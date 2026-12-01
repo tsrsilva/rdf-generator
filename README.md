@@ -3,7 +3,7 @@
 [![Remote Pipeline](https://github.com/tsrsilva/rdf-generator/actions/workflows/remote.yaml/badge.svg)](https://github.com/tsrsilva/rdf-generator/actions)
 [![DOI](https://zenodo.org/badge/github/1069062889.svg)](https://doi.org/10.5281/zenodo.24712537)
 
-A Python tool that generates **RDF phenotype graphs** from JSON and NEXUS matrices, applying **SHACL validation** and producing **graph visualizations** with Graphviz.
+A Python tool that generates **RDF phenotype graphs** from JSON and NEXUS matrices and applies **SHACL validation**.
 
 ---
 
